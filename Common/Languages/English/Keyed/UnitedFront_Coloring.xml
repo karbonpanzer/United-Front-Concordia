@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Color Menu -->
+  <UFR_EditColorsTitle>Edit armor colors - {0}</UFR_EditColorsTitle>
+  <UFR_ColorTab_Armor>Armor</UFR_ColorTab_Armor>
+  <UFR_ColorTab_Helmet>Helmet</UFR_ColorTab_Helmet>
+  <UFR_ColorDefault>Reset to default</UFR_ColorDefault>  
+  <UFR_ColorPrimary>Primary color</UFR_ColorPrimary>
+  <UFR_ColorSecondary>Secondary color</UFR_ColorSecondary>
+  <UFR_ColorRandom>Random</UFR_ColorRandom>
+  <UFR_ColorFavorite>Set to favorite</UFR_ColorFavorite>
+  <UFR_ColorIdeoligion>Set to ideoligion</UFR_ColorIdeoligion>
+  <UFR_Cancel>Cancel</UFR_Cancel>
+  <UFR_Reset>Reset</UFR_Reset>
+  <UFR_Accept>Accept</UFR_Accept>
+  <UFR_ColorPrimaryLocked>Set at the styling station</UFR_ColorPrimaryLocked>
+  <UFR_ColorSectionRole>Role colors</UFR_ColorSectionRole>
+  <UFR_ColorSectionOther>Ideology colors</UFR_ColorSectionOther>
+  <UFR_FavoriteColorPickerTip>{PAWN_labelShort}'s favorite color.</UFR_FavoriteColorPickerTip>
+  <UFR_IdeoColorPickerTip>{PAWN_labelShort}'s ideoligion color.</UFR_IdeoColorPickerTip>
+  <UFR_ApparelLockedCannotRecolor>{PAWN_labelShort} can't recolor {APPAREL_label} because it is locked.</UFR_ApparelLockedCannotRecolor>
+
+  <!-- Dev Debug Gizmo -->
+  <UFR_DevEditColors>Edit colors</UFR_DevEditColors>
+  <UFR_DevEditColorsDesc>Open the armor role color editor for this pawn.</UFR_DevEditColorsDesc>
+
+  <!-- Armament Bench-->
+  <UFR_EditArmor>Change armor role color</UFR_EditArmor>
+  <UFR_EditArmorUnreachable>Cannot change role color (unreachable)</UFR_EditArmorUnreachable>
+
+  <!-- Assault Shield -->
+  <UFR_ShieldRecharging>Recharging {0}s</UFR_ShieldRecharging>
+  <UFR_ShieldPersonalTip>Assault shield energy. Blocks incoming projectiles while it has energy, then recharges over time.</UFR_ShieldPersonalTip>
+
+</LanguageData>

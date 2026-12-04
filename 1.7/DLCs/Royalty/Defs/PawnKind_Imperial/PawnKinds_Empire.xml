@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <PawnKindDef ParentName="UFR_MilitaryBase">
+    <defName>UFR_Empire_HeavyTrooper</defName>
+    <label>heavy trooper</label>
+    <labelPlural>heavy troopers</labelPlural>
+    <defaultFactionType>Empire</defaultFactionType>
+    <apparelColor>(75,75,75)</apparelColor>
+    <combatPower>120</combatPower>
+    <maxGenerationAge>45</maxGenerationAge>
+    <apparelRequired>
+      <li>UFR_CarapaceArmor</li>
+      <li>UFR_CarapaceHelmet</li>
+      <li>UFR_InfantryUniform</li>      
+      <li>UFR_CarapaceGloves</li>
+      <li>UFR_CarapaceBoots</li>      
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1.0</apparelAllowHeadgearChance>
+    <weaponMoney>1000~2500</weaponMoney>
+    <weaponTags>
+      <li>IndustrialGunAdvanced</li>
+      <li>Gun_ChargeRifle</li>
+    </weaponTags>
+    <techHediffsChance>0.05</techHediffsChance>
+    <techHediffsMoney>200~600</techHediffsMoney>
+    <backstoryFiltersOverride>
+      <li>
+        <categories>
+          <li>ImperialFighter</li>
+        </categories>
+      </li>
+    </backstoryFiltersOverride>
+    <disallowedTraits>
+      <li>Brawler</li>
+    </disallowedTraits>
+    <skills>
+      <li>
+        <skill>Shooting</skill>
+        <range>5~11</range>
+      </li>
+    </skills>
+    <modExtensions>
+      <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="CETeam.CombatExtended">
+        <primaryMagazineCount>3~5</primaryMagazineCount>
+        <sidearms>
+          <li>
+            <generateChance>0.5</generateChance>
+            <sidearmMoney>150~350</sidearmMoney>
+            <weaponTags>
+              <li>CE_Sidearm_Melee</li>
+            </weaponTags>
+          </li>
+          <li>
+            <generateChance>0.175</generateChance>
+            <sidearmMoney>80~160</sidearmMoney>
+            <weaponTags>
+              <li>CE_FlareLauncher</li>
+            </weaponTags>
+            <magazineCount>4~8</magazineCount>
+          </li>
+          <li>
+            <generateChance>0.25</generateChance>
+            <sidearmMoney>10~100</sidearmMoney>
+            <weaponTags>
+              <li>GrenadeSmoke</li>
+            </weaponTags>
+            <magazineCount>0~1</magazineCount>
+          </li>
+          <li>
+            <generateChance>0.15</generateChance>
+            <sidearmMoney>10~100</sidearmMoney>
+            <weaponTags>
+              <li>GrenadeDestructive</li>
+            </weaponTags>
+            <magazineCount>0~0</magazineCount>
+          </li>
+        </sidearms>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+
+</Defs>
