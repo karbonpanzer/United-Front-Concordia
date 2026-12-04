@@ -345,7 +345,7 @@
 		</value>
 	</Operation>
 
-	<!-- FrequencySpear -->
+	<!-- Frequency Spear -->
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[defName="UFR_FrequencySpear"]/tools</xpath>
 		<value>

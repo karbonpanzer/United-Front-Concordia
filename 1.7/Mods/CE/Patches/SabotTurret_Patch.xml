@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
 
+	<!-- M72 Sabot Turret (8x48mm ETC) -->
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[defName="UFR_Turret_Sabot"]/description</xpath>
 		<value>
@@ -126,6 +127,7 @@
 		</FireModes>
 	</Operation>
 
+	<!-- M107 Sabot Cannon (14x80mm ETC) -->
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[defName="UFR_Turret_SabotCannon"]/description</xpath>
 		<value>

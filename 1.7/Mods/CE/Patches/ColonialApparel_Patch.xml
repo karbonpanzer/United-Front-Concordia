@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
 
-	<!-- UFR_InfantryUniform -->
+	<!-- InfantryUniform -->
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="UFR_InfantryUniform"]/statBases</xpath>
 		<value>
@@ -16,7 +16,7 @@
 		</value>
 	</Operation>
 
-	<!-- UFR_Hat_Beret -->
+	<!-- Beret -->
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="UFR_Hat_Beret"]/statBases</xpath>
 		<value>
@@ -30,7 +30,7 @@
 		</value>
 	</Operation>
 
-	<!-- UFR_CommanderCap -->
+	<!-- Commander Cap -->
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="UFR_CommanderCap"]/statBases</xpath>
 		<value>
