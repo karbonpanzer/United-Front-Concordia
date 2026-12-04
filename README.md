@@ -19,90 +19,79 @@ The United Front adds in a new group arriving to the rimworld, which are the "Co
 - **Colonial Administration** - A faction of colonists from a spacer civilization who are part of a colonization effort on this rimworld.
 - **Colonial Militia** - A heavily armed faction from a spacer civilization who were formally part of the colonization efforts.
 
-## Scenarios
+## Research
 
-- **Colonization Efforts** - Looking for opportunity away from home, you four have chosen to embark on a colonization effort.
-- **Occupation Force** - Under the orders of your government in their efforts to expand. The five of you were sent to scout this world for the eventual coming of the fleet.
-
-**Research** (in The United Front research tab):
-- Colonial Fabrication Methods (prereq: Fabrication)
-- Carapace Armor (prereq: Colonial Fabrication Methods)
-- Medic Carapace Armor (prereq: Carapace Armor)
-- Engineer Carapace Armor (prereq: Carapace Armor)
-- Police Carapace Armor (prereq: Carapace Armor)
-- Scout Carapace Armor (prereq: Carapace Armor)
-- Assault Carapace Armor (prereq: Carapace Armor)
-- Veteran Carapace Armor (prereq: Carapace Armor)
-- Commander Carapace Armor (prereq: Carapace Armor)
-- Colonial Uniforms (prereq: Complex Clothing)
-- Modified Shields (prereq: Shield Belt)
-- High-Frequency Resonators (prereq: Colonial Fabrication Methods)
-- Electrothermal-Chemical Munitions (prereq: Colonial Fabrication Methods)
-- Heavy Electrothermal-Chemical Munitions (prereq: Electrothermal-Chemical Munitions)
-- Sabot Turrets (prereq: Electrothermal-Chemical Munitions)
+- **Colonial Fabrication Methods** (prereq: Fabrication)
+- **Carapace Armor** (prereq: Colonial Fabrication Methods)
+- **Medic, Engineer, Police, Scout, Assault, Veteran and Commander Carapace Armor** (each prereq: Carapace Armor)
+- **Colonial Uniforms** (prereq: Complex Clothing)
+- **Modified Shields** (prereq: Shield Belt)
+- **High-Frequency Resonators** (prereq: Colonial Fabrication Methods)
+- **ETC Munitions** (prereq: Colonial Fabrication Methods)
+- **Heavy ETC Munitions** (prereq: ETC Munitions; needs a hi-tech research bench with a multi-analyzer)
+- **ETC Turret** (prereq: ETC Munitions; needs a hi-tech research bench with a multi-analyzer)
 
 ## Apparel
 
-- **Carapace Armor** - A suit of armor, made up of a lightweight plasteel-weave plates which provide moderate protection and with an integrated webbing system configured for standard infantry use. Created as a cheaper alternative to power armor during conflicts. Armor like this is often used by imperial army regulars and urbworld military forces.
-- **Carapace Helmet** - An armored helmet with built in communication system and a protective plasteel-weave plate. Armor like this is often used by imperial army regulars and urbworld military forces.
-- **Carapace Boots** - A set of plasteel-weave plate boots. They provide decent protection and cause no hindrance to the wearer.
-- **Carapace Gloves** - A set of plasteel-weave plate gloves. They provide decent protection and cause no hindrance to the wearer.
-- **Medic Carapace Armor and Helmet** - Medical tend quality +10%.
-- **Engineer Carapace Armor and Helmet** - Construction speed +10%.
-- **Police Carapace Armor and Helmet** - Slave suppression +10%.
-- **Commander Carapace Armor and Helmet** - Social impact +15%, psychic sensitivity +10%, neural heat recovery +0.066.
-- **Assault Carapace Armor and Helmet** - Melee damage +10%. Can throw frag grenades (8 charges, refilled with frag grenades).
-- **Scout Carapace Armor and Helmet** - Shooting accuracy +0.5. Grants the stealth field ability, turning the wearer invisible for a short time; using a weapon collapses the field.
-- **Veteran Carapace Armor and Helmet** - Pain shock threshold +10%.
-- **Assault Shield Belt** - A modified projectile-repulsion device. It will still attempt to stop incoming projectiles and shrapnel but has been enhanced to provide stronger protection against heat and to allow the wearer to fire while the shield is active. The cost though is that it takes longer to recharge, the shield is weaker, and shuts down instantly if hit by EMP.
+- **Carapace Armor** - Lightweight plasteel-weave plates with integrated webbing, made as a cheaper alternative to power armor.
+- **Carapace Helmet** - An armored helmet with a built in communication system and a protective plasteel-weave plate.
+- **Carapace Boots and Gloves** - Plasteel-weave plate boots and gloves that provide decent protection and cause no hindrance to the wearer.
+- **Medic Carapace Armor and Helmet** - Carapace Armor configured for providing medical assistance in the field.
+- **Engineer Carapace Armor and Helmet** - Carapace Armor configured for combat engineering.
+- **Police Carapace Armor and Helmet** - Carapace Armor configured for law enforcement.
+- **Commander Carapace Armor and Helmet** - Higher quality Carapace Armor configured for command.
+- **Assault Carapace Armor and Helmet** - Carapace Armor with additional plates and a face guard, configured to throw frag grenades.
+- **Scout Carapace Armor and Helmet** - Carapace Armor with a bandoleer for high caliber bullets and a thermooptical camouflage generator.
+- **Veteran Carapace Armor and Helmet** - Carapace Armor with additional plating.
+- **Assault Shield Belt** - A modified shield belt that also blocks heat and lets the wearer fire out, but is weaker, recharges slower and shuts down instantly from EMP.
 - **Infantry Uniform** - A jumpsuit featuring various pockets and designed to be accommodating in most environments.
-- **Beret** - A soft, round, cap made from fabrics and often used by imperial army personnel and urbworld artists.
-- **Commander Cap** - A hat featuring a short visor, a polished leather strap, and high quality fabrics. Often worn by imperial army commanders and urbworld dictators.
+- **Beret** - A soft, round, cap made from fabrics.
+- **Commander Cap** - A hat featuring a short visor, a polished leather strap, and high quality fabrics.
 
 ## Weapons
 
-- **Sabot Pistol** - This high-tech, semi-automatic pistol uses electrothermal-chemical ammunition to fire larger caliber bullets at incredibly fast speeds.
-- **Sabot Shotgun** - A high-tech shotgun designed using electrothermal-chemical shells. +Unique variant available (Odyssey).
-- **Sabot Assault Rifle** - A service rifle that uses electrothermal-chemical ammunition to fire high power sabots. +Unique variant available (Odyssey).
-- **Sabot Sniper Rifle** - A specialized electrothermal-chemical rifle designed for extreme-ranges and anti-tank usage.
-- **Sabot Autocannon** - A massive electrothermal-chemical rotary cannon converted to portable use.
-- **Frequency Knife** - A composite plasteel dagger fitted with a small resonator which vibrates the blade at high frequencies.
-- **Frequency Sword** - A composite plasteel sword fitted with a resonator which vibrates the blade at high frequencies.
-- **Frequency Spear** - A composite plasteel spear fitted with an overclocked resonator which vibrates the spearhead at incredibly high frequencies.
-- **Frequency Club** - A composite plasteel club fitted with a resonator which vibrates the head at high frequencies. Its strikes also deal EMP damage.
-- **Frequency Hammer** - A composite plasteel warhammer fitted with an overclocked resonator which vibrates the head at incredibly high frequencies.
-- **Frequency Greatsword** - A composite plasteel greatsword fitted with an overclocked resonator which vibrates the blade at incredibly high frequencies.
+- **Sabot Pistol** - A compact, semi-automatic ETC pistol firing sabot-like bullets with significant armor penetration, ideal as a close quarters sidearm.
+- **Sabot Shotgun** - A magazine-fed ETC shotgun firing flechettes for powerful damage and armor penetration at close range, ideal for personal defense. +Unique variant available.
+- **Sabot Assault Rifle** - An ETC service rifle firing high-velocity sabots with immense armor penetration, common among spacer factions for its accuracy and reliability. +Unique variant available.
+- **Sabot Sniper Rifle** - An anti-tank ETC rifle with high damage and armor penetration at extreme range, though unwieldy without a stable firing position.
+- **Sabot Autocannon** - A massive ETC rotary cannon converted to portable use, firing anti-tank sabots in devastating bursts, though even enhanced soldiers struggle with its mass.
+- **Frequency Knife** - A plasteel dagger with a small resonator that can weaken molecular structures, though its short blade makes it less effective.
+- **Frequency Sword** - A plasteel sword with a resonator that weakens the molecular structure of anything it cuts, though it is quite heavy.
+- **Frequency Spear** - An overclocked plasteel spear that can shatter molecular structures, with great reach but a weight only the best can use effectively.
+- **Frequency Club** - A plasteel club whose resonator weakens anything it hits, often shattering its targets, though it is quite heavy. Its strikes also deal EMP damage.
+- **Frequency Hammer** - An overclocked plasteel warhammer that can shatter armor with the right strike, its weight adding force at the cost of being slow to use.
+- **Frequency Greatsword** - An overclocked plasteel greatsword whose additional weight pushes its cuts ever further, though it takes a skilled warrior to use effectively.
+
+## Buildings
+
+- **Armaments Bench** - A workbench with advanced tools for spacer equipment, needed to produce carapace armor, sabot and frequency weapons, and ETC ammo with Combat Extended.
+- **Sabot Turret** - A portable automatic turret mounting a compact ETC gun that fires heavy depleted uranium sabots.
+- **Sabot Cannon** - A heavy automatic turret mounting an ETC repeating cannon that fires anti-tank sabots in long bursts.
 
 ## Extras
 
-- **Armaments Bench** - A workbench needed to produce Carapace Armor, Sabot, and Frequency weapons. With Combat Extended it also makes ETC ammo.
-- **Promachus** - A manufactured cocktail of alcohol, painkillers, and radioactive materials for usage by assault troops.
-- **Sabot Turret** - A turret designed to fire depleted uranium sabot shells, incredibly powerful.
-- **Sabot Cannon** - A heavy automatic cannon that fires anti-tank sabots in long bursts.
+- **Promachus** - A cocktail of alcohol, painkillers and radioactive materials for assault troops that dulls pain and sharpens reflexes, though excess can lead to addiction and death.
 
 ## Combat Extended
 
 <p align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044"><img src="https://raw.githubusercontent.com/CombatExtended-Continued/CombatExtended/master/Media/Badge_CE_compatible.png" alt="Combat Extended compatible"></a></p>
 
-United Front - Concordia has built-in Combat Extended support, no separate patch needed. Though suggestions are welcome to improve the patch.
+Built-in support, no separate patch needed. Suggestions to improve it are welcome.
 
-| Weapon | Ammo |
-|---|---|
-| Sabot Pistol | 5x32mm ETC (12) |
-| Sabot Shotgun | 20x55mm ETC (6) |
-| Sabot Assault Rifle | 8x48mm ETC (30) |
-| Sabot Sniper Rifle | 14x80mm ETC (5) |
-| Sabot Autocannon | 14x80mm ETC (30) |
-| Sabot Turret | 8x48mm ETC (60) |
-| Sabot Cannon Turret | 14x80mm ETC (120) |
+| Weapon | Name with CE | Ammo |
+|---|---|---|
+| Sabot Pistol | M40 Pistol | 5x32mm ETC (12) |
+| Sabot Shotgun | M401 Shotgun | 20x55mm ETC (6) |
+| Sabot Assault Rifle | M44 Assault Rifle | 8x48mm ETC (30) |
+| Sabot Sniper Rifle | M120 Anti-Materiel Rifle | 14x80mm ETC (5) |
+| Sabot Autocannon | M70 Repeating Cannon | 14x80mm ETC (30) |
+| Sabot Turret | Sabot Turret | 8x48mm ETC (60) |
+| Sabot Cannon | Sabot Cannon | 14x80mm ETC (120) |
 
 ## FAQ
 
-**Why do they look like knockoff Clone/Storm Troopers?**  
-Because I wanted to make them paintable and so everything is white and masked to make it so. Which is 90% of what Clone/Stormtrooper designs.
-
 **Can you make a patch for another mod?**  
-Post it in the suggestions thread. I'm happy to patch conflicts or mods that would benefit from it.
+Leave a comment. I'm happy to patch conflicts or mods that would benefit from it.
 
 **I don't like something, fix it!**  
 Learn how to make a patch and change it yourself.
@@ -112,11 +101,11 @@ Leave a comment, if I make a thread for it people will never use it.
 
 ## Credits
 
+<p align="center"><img src="About/EndOfTheFrontier.png" alt="End of the Frontier" width="1280"></p>
+
+I am currently working on additions to this new mod series which I am calling "End of the Frontier," which will see some more additions based in the "Alexandria Wept" setting I wrote.
+
 **Karbonpanzer** - Coder, artist and editor  
 **Orion** - Big thanks for the Shader even though I did not use it this go around.  
-**Aelanna** - For the tips about sourcing sounds for weapons. 
-**Ludeon Studios** - For Great Game.  
-
-[GitHub repository](https://github.com/karbonpanzer/United-Front-Colonials)
-
-Code licensed under LGPL. Art licensed under CC BY-NC-SA 4.0.
+**Aelanna** - For the tips about sourcing sounds for weapons.  
+**Ludeon Studios** - For Great Game.
