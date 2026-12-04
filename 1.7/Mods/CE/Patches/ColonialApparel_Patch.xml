@@ -9,6 +9,12 @@
 			<WornBulk>1</WornBulk>
 		</value>
 	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="UFR_InfantryUniform"]/statBases/StuffEffectMultiplierArmor</xpath>
+		<value>
+			<StuffEffectMultiplierArmor>1</StuffEffectMultiplierArmor>
+		</value>
+	</Operation>
 
 	<!-- UFR_Hat_Beret -->
 	<Operation Class="PatchOperationAdd">
@@ -17,12 +23,24 @@
 			<Bulk>1</Bulk>
 		</value>
 	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="UFR_Hat_Beret"]/statBases/StuffEffectMultiplierArmor</xpath>
+		<value>
+			<StuffEffectMultiplierArmor>3</StuffEffectMultiplierArmor>
+		</value>
+	</Operation>
 
 	<!-- UFR_CommanderCap -->
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="UFR_CommanderCap"]/statBases</xpath>
 		<value>
 			<Bulk>1</Bulk>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="UFR_CommanderCap"]/statBases/StuffEffectMultiplierArmor</xpath>
+		<value>
+			<StuffEffectMultiplierArmor>2</StuffEffectMultiplierArmor>
 		</value>
 	</Operation>
 
