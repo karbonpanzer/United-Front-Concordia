@@ -305,6 +305,7 @@
                 <li>Cloth</li>
             </thingDefs>
         </apparelStuffFilter>
+        <naturalEnemy>true</naturalEnemy>
         <techLevel>Spacer</techLevel>
         <allowedCultures>
             <li>Astropolitan</li>
