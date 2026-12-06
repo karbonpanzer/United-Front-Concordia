@@ -278,6 +278,7 @@
       </tags>
     </apparel>
     <thingCategories>
+      <li>ApparelArmor</li>
       <li MayRequire="VanillaExpanded.VARME">VAE_BootsAndGloves</li>
     </thingCategories>      
     <tradeTags>       
@@ -348,6 +349,7 @@
       </tags>
     </apparel>
     <thingCategories>
+      <li>ApparelArmor</li>
       <li MayRequire="VanillaExpanded.VARME">VAE_BootsAndGloves</li>
     </thingCategories>     
     <tradeTags>       
